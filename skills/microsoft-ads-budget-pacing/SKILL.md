@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-budget-pacing
-description: 'Microsoft Ads (Bing Ads) budget pacing with Ryze AI: compare monthly ad spend with your budget, forecast the month end, and find campaigns that hit their budget or stopped spending. Changes a budget only after your approval. Use when asked "are we on budget on Bing this month", "will Microsoft Ads overspend" or "why did my Bing campaign stop spending". For bids and strategies, use microsoft-ads-bidding-check.'
+description: 'Microsoft Ads (Bing Ads) budget pacing: compare monthly ad spend with your budget, forecast the month end, and find campaigns that hit their budget or stopped spending. Changes a budget only after your approval. Use when asked "are we on budget on Bing this month", "will Microsoft Ads overspend" or "why did my Bing campaign stop spending". For bids and strategies, use microsoft-ads-bidding-check.'
 ---
 
 # Microsoft Ads budget pacing
