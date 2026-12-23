@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-search-terms
-description: 'Reviews the real searches that triggered Microsoft Ads (Bing Ads): finds searches that waste money, prepares exact negative keywords, spots negatives that block good searches, and suggests converting searches to add as keywords. Adds them after your approval. Use when asked "which Bing searches waste money", "find negative keywords for Microsoft Ads" or "clean up my Bing search terms". For the whole account, use microsoft-ads-audit.'
+description: 'Microsoft Ads (Bing Ads) search terms cleanup with Ryze AI: find wasted spend, prepare negative keywords, spot negatives that block good searches, and turn converting queries into keywords. Adds them after your approval. Use when asked "which Bing searches waste money", "find negative keywords for Microsoft Ads" or "clean up my Bing search terms". For the whole account, use microsoft-ads-audit.'
 ---
 
 # Microsoft Ads search terms

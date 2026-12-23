@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-audit
-description: 'Reviews a Microsoft Ads (Bing Ads) account and ranks the problems by the money they touch: conversion tracking, campaigns that spend without results or cost too much, rejected ads and keywords, and room to grow. Gives a short verdict, one table and up to three next steps. Use when asked "audit my Microsoft Ads", "how is my Bing account doing" or "where do we waste money on Bing". For search queries only, use microsoft-ads-search-terms.'
+description: 'Microsoft Ads (Bing Ads) audit with Ryze AI: check conversion tracking, wasted spend, high-cost campaigns, rejected ads and keywords, and rank PPC problems by the money they touch. Gives a short verdict, one table and up to three next steps. Use when asked "audit my Microsoft Ads", "how is my Bing account doing" or "where do we waste money on Bing". For search queries only, use microsoft-ads-search-terms.'
 ---
 
 # Microsoft Ads audit

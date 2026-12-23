@@ -1,8 +1,8 @@
 {
   "name": "ryze-microsoft-ads",
   "displayName": "Microsoft Ads by Ryze AI",
-  "version": "1.0.1",
-  "description": "Microsoft Ads (Bing Ads) plugin for Claude by Ryze AI. Run a Microsoft Advertising audit, find wasted spend, clean up search terms and negative keywords, track budget pacing, check bidding and review a Google Ads import. The Ryze AI Microsoft Ads MCP reads your live campaigns, keywords, conversion goals and PPC results, or you can upload reports. Ryze AI can add negative keywords, change budgets and bids and pause campaigns, only after you approve each change.",
+  "version": "1.0.2",
+  "description": "Microsoft Ads (Bing Ads) plugin for Claude by Ryze AI. Run a Microsoft Advertising audit, find wasted spend, clean up search terms and negative keywords, track budget pacing, check bidding and review a Google Ads import. The Ryze AI Microsoft Ads MCP reads your live campaigns, keywords, conversion goals and PPC results, or you can upload reports. Ryze AI can add negative keywords, change budgets and bids and pause campaigns, only after you approve each change. Live data needs a Ryze AI account.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"

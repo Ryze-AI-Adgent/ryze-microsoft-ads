@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-google-import-check
-description: 'Compares campaigns imported from Google Ads into Microsoft Ads (Bing Ads) with the originals: status, budgets, bid strategies, negative keywords, ads and conversion goals. Says whether to hold, keep paused or switch on, and lists what to fix. Use when asked "check my Google Ads import to Bing", "did my campaigns import correctly" or "is it safe to turn on the imported campaigns". For campaigns that already run, use microsoft-ads-audit.'
+description: 'Google Ads import check for Microsoft Ads (Bing Ads) with Ryze AI: compare imported campaigns with the originals by status, budget, bidding, negative keywords, ads and conversion goals. Says whether to hold, keep paused or switch on, and lists what to fix. Use when asked "check my Google Ads import to Bing", "did my campaigns import correctly" or "is it safe to turn on the imported campaigns". For campaigns that already run, use microsoft-ads-audit.'
 ---
 
 # Google Ads import check

@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-bidding-check
-description: 'Checks whether each Microsoft Ads (Bing Ads) campaign uses a bid strategy that fits its data: enough conversions, revenue recorded, a realistic target, and sensible keyword bids. Gives a verdict per campaign and can change keyword bids after your approval. Use when asked "is my Bing bid strategy right", "should I use Target CPA on Microsoft Ads" or "check my Bing keyword bids". For monthly spend, use microsoft-ads-budget-pacing.'
+description: 'Microsoft Ads (Bing Ads) bidding check with Ryze AI: see whether Target CPA, Target ROAS, Enhanced CPC and keyword bids fit each campaign''s conversions and revenue. Gives a verdict per campaign and can change keyword bids after your approval. Use when asked "is my Bing bid strategy right", "should I use Target CPA on Microsoft Ads" or "check my Bing keyword bids". For monthly spend, use microsoft-ads-budget-pacing.'
 ---
 
 # Microsoft Ads bidding check
