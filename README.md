@@ -1,6 +1,6 @@
 # Microsoft Ads by Ryze AI
 
-See where your Microsoft Ads (Bing Ads) money goes and what to fix first. Claude checks your conversion tracking first, then shows which campaigns and searches waste money, where the month will end against your budget, which bid strategies cannot work as set, and what changed when campaigns were imported from Google Ads. It works from your live account or from files you upload. Each answer is a short verdict, one or two tables and up to three next steps.
+See where your Microsoft Ads (Bing Ads) money goes and what to fix first. Your AI assistant checks your conversion tracking first, then shows which campaigns and searches waste money, where the month will end against your budget, which bid strategies cannot work as set, and what changed when campaigns were imported from Google Ads. It works from your live account or from files you upload. Each answer is a short verdict, one or two tables and up to three next steps.
 
 Ryze AI is independent of Microsoft and Google. They do not make, sponsor or endorse this plugin.
 
@@ -14,7 +14,7 @@ Ryze AI is independent of Microsoft and Google. They do not make, sponsor or end
 
 ## Skills
 
-| Skill | Ask Claude | What you get |
+| Skill | What to ask | What you get |
 |---|---|---|
 | `microsoft-ads-audit` | "Audit my Microsoft Ads" | Problems ranked by the money they touch, and what to fix first |
 | `microsoft-ads-search-terms` | "Clean up my Bing search terms" | Searches to block, searches to add, and negatives that block good searches |
@@ -22,7 +22,7 @@ Ryze AI is independent of Microsoft and Google. They do not make, sponsor or end
 | `microsoft-ads-bidding-check` | "Check my Bing bidding" | A verdict per campaign, and keyword bids to change |
 | `microsoft-ads-google-import-check` | "Check my Google Ads import" | Differences from Google Ads, and a verdict: hold, keep paused or switch on |
 
-With your approval, Claude can add keywords, add or remove negative keywords, turn campaigns, ad groups, ads and keywords on or off, and change daily budgets and keyword bids. It cannot change bid strategies, targeting or conversion goals, so you get the steps for those.
+With your approval, the assistant can add keywords, add or remove negative keywords, turn campaigns, ad groups, ads and keywords on or off, and change daily budgets and keyword bids. It cannot change bid strategies, targeting or conversion goals, so you get the steps for those.
 
 ## What you need
 
@@ -31,11 +31,11 @@ With your approval, Claude can add keywords, add or remove negative keywords, tu
 
 ## How it connects
 
-The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, Claude asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. Claude then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
+The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, your AI assistant asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. The assistant then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
 
 ## What the server can do
 
-All Ryze AI plugins share one server, so it has more tools than this plugin needs. Claude can see them once you sign in. They work only on platforms you connected.
+All Ryze AI plugins share one server, so it has more tools than this plugin needs. Your assistant can see them once you sign in. They work only on platforms you connected.
 
 - **Read:** campaigns, spend and results from Google Ads, Meta Ads, Microsoft Ads, TikTok Ads and LinkedIn Ads; ads in the public Meta Ad Library; Google Analytics 4 and Search Console reports; Google Drive files and sheets; Shopify products, content and order totals; WordPress posts and pages.
 - **Change ads:** turn campaigns, ad groups or ad sets, ads and keywords on or off, change budgets and keyword bids, add keywords, create and edit Google search ads, upload images to Google Ads, and apply or dismiss Google Ads recommendations.
@@ -50,9 +50,9 @@ It has no tools that control a web browser.
 
 ## Stay in control
 
-The skills tell Claude to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
+The skills tell the assistant to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
 
-- open the settings of this connector in Claude and block the tools you do not want, or have Claude ask before using them;
+- open the connector settings in your AI app and, where the app allows it, block the tools you do not want or require a confirmation before they run;
 - connect only the platforms you need;
 - work from files and not sign in at all.
 

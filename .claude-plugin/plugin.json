@@ -1,13 +1,13 @@
 {
   "name": "ryze-microsoft-ads",
   "displayName": "Microsoft Ads by Ryze AI",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Microsoft Ads (Bing Ads) reporting and account review from your own data. Reads campaigns, keywords, search terms, conversion goals and budgets, and shows wasted spend, negative keyword candidates, budget pacing, bidding settings and differences after a Google Ads import. Works with live Microsoft Advertising data through the Ryze AI MCP connector or with reports you upload. Changing keywords, negatives, budgets, bids or campaign status needs your approval.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
   },
-  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-microsoft-ads",
+  "homepage": "https://www.get-ryze.ai/?utm_source=plugin_directory&utm_medium=plugin&utm_campaign=ryze-microsoft-ads",
   "repository": "https://github.com/Ryze-AI-Adgent/ryze-microsoft-ads",
   "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
   "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
